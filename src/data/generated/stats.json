@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T11:48:00.228Z",
+  "generatedAt": "2026-11-29T11:58:34.160Z",
   "totals": {
-    "contributionsLastYear": 2968,
-    "currentStreak": 5,
+    "contributionsLastYear": 2951,
+    "currentStreak": 0,
     "longestStreak": 12,
     "topLanguage": "Ruby",
     "prsMerged": 565,
@@ -135,7 +135,7 @@
   "prSampleSize": 500,
   "snapshot": {
     "hasStale": true,
-    "snapshotAt": "2026-11-27T12:23:36.784Z",
+    "snapshotAt": "2026-11-28T11:48:00.228Z",
     "staleFields": [
       "prsMerged",
       "prsOpened",
