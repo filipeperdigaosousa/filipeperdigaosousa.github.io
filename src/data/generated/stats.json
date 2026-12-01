@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T13:43:33.820Z",
+  "generatedAt": "2026-12-01T21:07:48.401Z",
   "totals": {
-    "contributionsLastYear": 2966,
+    "contributionsLastYear": 2983,
     "currentStreak": 2,
     "longestStreak": 12,
     "topLanguage": "Ruby",
@@ -13,11 +13,11 @@
     "prsMergedAllTime": 1178,
     "distinctAuthorsReviewed": 16,
     "reposTouched": 16,
-    "careerTotal": 16731,
+    "careerTotal": 16748,
     "firstActiveYear": 2016,
     "yearsShipping": 11,
     "peakYear": 2026,
-    "peakYearTotal": 2924
+    "peakYearTotal": 2941
   },
   "careerYears": [
     {
@@ -62,7 +62,7 @@
     },
     {
       "year": 2026,
-      "total": 2924
+      "total": 2941
     }
   ],
   "cycle": {
@@ -135,7 +135,7 @@
   "prSampleSize": 500,
   "snapshot": {
     "hasStale": true,
-    "snapshotAt": "2026-11-29T11:58:34.160Z",
+    "snapshotAt": "2026-11-30T13:43:33.820Z",
     "staleFields": [
       "prsMerged",
       "prsOpened",
