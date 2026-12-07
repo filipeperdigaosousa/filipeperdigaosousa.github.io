@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T11:56:43.794Z",
+  "generatedAt": "2026-12-07T13:29:24.513Z",
   "totals": {
-    "contributionsLastYear": 3014,
-    "currentStreak": 0,
+    "contributionsLastYear": 3037,
+    "currentStreak": 2,
     "longestStreak": 12,
     "topLanguage": "Ruby",
     "prsMerged": 565,
-    "prsOpened": 604,
+    "prsOpened": 242,
     "prsReviewed": 648,
     "issuesOpened": 402,
-    "publicRepos": 14,
+    "publicRepos": 15,
     "prsMergedAllTime": 1178,
     "distinctAuthorsReviewed": 16,
-    "reposTouched": 16,
-    "careerTotal": 16821,
+    "reposTouched": 17,
+    "careerTotal": 16844,
     "firstActiveYear": 2016,
     "yearsShipping": 11,
     "peakYear": 2026,
-    "peakYearTotal": 3014
+    "peakYearTotal": 3037
   },
   "careerYears": [
     {
@@ -62,7 +62,7 @@
     },
     {
       "year": 2026,
-      "total": 3014
+      "total": 3037
     }
   ],
   "cycle": {
@@ -135,10 +135,9 @@
   "prSampleSize": 500,
   "snapshot": {
     "hasStale": true,
-    "snapshotAt": "2026-12-05T11:59:27.234Z",
+    "snapshotAt": "2026-12-06T11:56:43.794Z",
     "staleFields": [
       "prsMerged",
-      "prsOpened",
       "prsReviewed",
       "cycle",
       "sizeHistogram",
