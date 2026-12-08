@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T13:29:24.513Z",
+  "generatedAt": "2026-12-08T14:28:55.932Z",
   "totals": {
-    "contributionsLastYear": 3037,
+    "contributionsLastYear": 3083,
     "currentStreak": 2,
     "longestStreak": 12,
     "topLanguage": "Ruby",
-    "prsMerged": 565,
+    "prsMerged": 226,
     "prsOpened": 242,
     "prsReviewed": 648,
     "issuesOpened": 402,
@@ -13,11 +13,11 @@
     "prsMergedAllTime": 1178,
     "distinctAuthorsReviewed": 16,
     "reposTouched": 17,
-    "careerTotal": 16844,
+    "careerTotal": 16890,
     "firstActiveYear": 2016,
     "yearsShipping": 11,
     "peakYear": 2026,
-    "peakYearTotal": 3037
+    "peakYearTotal": 3083
   },
   "careerYears": [
     {
@@ -62,14 +62,14 @@
     },
     {
       "year": 2026,
-      "total": 3037
+      "total": 3083
     }
   ],
   "cycle": {
-    "p50": 17.7,
-    "mean": 39.4,
-    "p90": 89,
-    "sameDayPct": 69
+    "p50": 4.6,
+    "mean": 39.1,
+    "p90": 122.4,
+    "sameDayPct": 68
   },
   "topLanguages": [
     {
@@ -94,30 +94,30 @@
     }
   ],
   "sizeHistogram": {
-    "S": 272,
-    "M": 88,
-    "L": 66,
-    "XL": 74
+    "S": 80,
+    "M": 66,
+    "L": 34,
+    "XL": 46
   },
   "ttfrHistogram": {
-    "<1h": 221,
-    "1-4h": 84,
-    "4-24h": 106,
-    "1-3d": 58,
-    ">3d": 27
+    "<1h": 16,
+    "1-4h": 25,
+    "4-24h": 37,
+    "1-3d": 11,
+    ">3d": 25
   },
   "commitTypes": {
-    "feat": 374,
-    "fix": 245,
-    "refactor": 133,
-    "test": 56,
-    "chore": 36,
-    "docs": 2,
-    "perf": 8,
-    "style": 6,
-    "build": 4,
-    "ci": 2,
-    "other": 16
+    "feat": 449,
+    "fix": 467,
+    "refactor": 44,
+    "test": 20,
+    "chore": 42,
+    "docs": 7,
+    "perf": 2,
+    "style": 3,
+    "build": 15,
+    "ci": 3,
+    "other": 118
   },
   "contributionMix": {
     "commits": 1179,
@@ -132,17 +132,12 @@
       "issues": 14
     }
   },
-  "prSampleSize": 500,
+  "prSampleSize": 470,
   "snapshot": {
     "hasStale": true,
-    "snapshotAt": "2026-12-06T11:56:43.794Z",
+    "snapshotAt": "2026-12-07T13:29:24.513Z",
     "staleFields": [
-      "prsMerged",
       "prsReviewed",
-      "cycle",
-      "sizeHistogram",
-      "ttfrHistogram",
-      "commitTypes",
       "contributionMix"
     ]
   }
