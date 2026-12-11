@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-10T18:14:29.346Z",
+  "generatedAt": "2026-12-11T19:36:41.541Z",
   "totals": {
-    "contributionsLastYear": 3141,
-    "currentStreak": 2,
+    "contributionsLastYear": 3183,
+    "currentStreak": 3,
     "longestStreak": 12,
     "topLanguage": "Ruby",
-    "prsMerged": 230,
-    "prsOpened": 248,
+    "prsMerged": 234,
+    "prsOpened": 251,
     "prsReviewed": 648,
     "issuesOpened": 402,
     "publicRepos": 15,
     "prsMergedAllTime": 1178,
     "distinctAuthorsReviewed": 16,
     "reposTouched": 17,
-    "careerTotal": 16948,
+    "careerTotal": 16990,
     "firstActiveYear": 2016,
     "yearsShipping": 11,
     "peakYear": 2026,
-    "peakYearTotal": 3141
+    "peakYearTotal": 3183
   },
   "careerYears": [
     {
@@ -62,14 +62,14 @@
     },
     {
       "year": 2026,
-      "total": 3141
+      "total": 3183
     }
   ],
   "cycle": {
-    "p50": 4.8,
-    "mean": 39.4,
-    "p90": 124.5,
-    "sameDayPct": 67
+    "p50": 5,
+    "mean": 39.3,
+    "p90": 122.4,
+    "sameDayPct": 66
   },
   "topLanguages": [
     {
@@ -94,30 +94,30 @@
     }
   ],
   "sizeHistogram": {
-    "S": 83,
+    "S": 84,
     "M": 67,
-    "L": 34,
-    "XL": 46
+    "L": 35,
+    "XL": 48
   },
   "ttfrHistogram": {
     "<1h": 17,
     "1-4h": 25,
-    "4-24h": 39,
-    "1-3d": 12,
+    "4-24h": 41,
+    "1-3d": 13,
     ">3d": 25
   },
   "commitTypes": {
-    "feat": 452,
-    "fix": 468,
-    "refactor": 44,
+    "feat": 458,
+    "fix": 479,
+    "refactor": 46,
     "test": 21,
-    "chore": 49,
+    "chore": 50,
     "docs": 8,
     "perf": 2,
     "style": 3,
     "build": 15,
     "ci": 3,
-    "other": 118
+    "other": 125
   },
   "contributionMix": {
     "commits": 1179,
@@ -132,10 +132,10 @@
       "issues": 14
     }
   },
-  "prSampleSize": 474,
+  "prSampleSize": 478,
   "snapshot": {
     "hasStale": true,
-    "snapshotAt": "2026-12-09T16:46:31.074Z",
+    "snapshotAt": "2026-12-10T18:14:29.346Z",
     "staleFields": [
       "prsReviewed",
       "contributionMix"
