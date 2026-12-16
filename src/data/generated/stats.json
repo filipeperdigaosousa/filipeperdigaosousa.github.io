@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-15T23:09:03.482Z",
+  "generatedAt": "2026-12-16T14:25:37.534Z",
   "totals": {
-    "contributionsLastYear": 3286,
-    "currentStreak": 2,
+    "contributionsLastYear": 3320,
+    "currentStreak": 3,
     "longestStreak": 12,
     "topLanguage": "Ruby",
-    "prsMerged": 239,
-    "prsOpened": 254,
+    "prsMerged": 242,
+    "prsOpened": 257,
     "prsReviewed": 648,
     "issuesOpened": 402,
     "publicRepos": 15,
     "prsMergedAllTime": 1178,
     "distinctAuthorsReviewed": 16,
     "reposTouched": 17,
-    "careerTotal": 17093,
+    "careerTotal": 17127,
     "firstActiveYear": 2016,
     "yearsShipping": 11,
     "peakYear": 2026,
-    "peakYearTotal": 3286
+    "peakYearTotal": 3320
   },
   "careerYears": [
     {
@@ -62,14 +62,14 @@
     },
     {
       "year": 2026,
-      "total": 3286
+      "total": 3320
     }
   ],
   "cycle": {
-    "p50": 5,
-    "mean": 39.1,
-    "p90": 122.4,
-    "sameDayPct": 66
+    "p50": 4.8,
+    "mean": 38.7,
+    "p90": 122.1,
+    "sameDayPct": 67
   },
   "topLanguages": [
     {
@@ -94,10 +94,10 @@
     }
   ],
   "sizeHistogram": {
-    "S": 86,
+    "S": 87,
     "M": 68,
     "L": 36,
-    "XL": 49
+    "XL": 51
   },
   "ttfrHistogram": {
     "<1h": 17,
@@ -107,14 +107,14 @@
     ">3d": 25
   },
   "commitTypes": {
-    "feat": 468,
-    "fix": 497,
+    "feat": 480,
+    "fix": 501,
     "refactor": 46,
-    "test": 22,
-    "chore": 50,
+    "test": 26,
+    "chore": 51,
     "docs": 9,
     "perf": 2,
-    "style": 3,
+    "style": 4,
     "build": 15,
     "ci": 3,
     "other": 125
@@ -132,10 +132,10 @@
       "issues": 14
     }
   },
-  "prSampleSize": 483,
+  "prSampleSize": 486,
   "snapshot": {
     "hasStale": true,
-    "snapshotAt": "2026-12-14T19:18:53.024Z",
+    "snapshotAt": "2026-12-15T23:09:03.482Z",
     "staleFields": [
       "prsReviewed",
       "contributionMix"
